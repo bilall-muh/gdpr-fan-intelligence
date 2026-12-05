@@ -176,4 +176,4 @@ and [`docs/DECISIONS.md`](docs/DECISIONS.md) record where work stands and why.
 
 ## License
 
-[MIT](LICENSE) © 2026 Muhammad Afzaal Afzal
+[MIT](LICENSE) © 2026 Muhammad Bilal
